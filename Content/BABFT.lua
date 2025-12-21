@@ -2,7 +2,6 @@
 
 -- Services
 local Players = game:GetService("Players")
-local RunService = game:GetService("RunService")
 
 -- Functions
 local function LoadLibrary()
@@ -48,7 +47,7 @@ end
 local Window = Library:CreateWindow({
     Title = "Arcane Hub",
     Tag = "BABFT",
-    Keybind = "RightShift",
+    Keybind = "F1",
     AutoShow = true
 })
 
@@ -57,7 +56,7 @@ local FarmContainer = MainTab:AddContainer({ Name = "Autofarm", Side = "Left", A
 
 local FarmActive = false
 FarmContainer:AddToggle({
-    Name = "Autofarm",
+    Name = "Enable Autofarm",
     Value = false,
     Callback = function(Value)
         FarmActive = Value
