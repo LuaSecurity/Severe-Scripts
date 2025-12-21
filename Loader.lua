@@ -30,6 +30,11 @@ local Username = LocalPlayer.Name
 
 local games = {
     [537413528] = {"Build A Boat For Treasure", "BABFT.lua"},
+    [286090429] = {"Arsenal", "Arsenal.lua"},
+    [155615604] = {"Prison Life", "PrisonLife.lua"},
+    
+    [7215881810] = {"Strongest Punch Simulator", "SPS.lua"},
+    [6875469709] = {"Strongest Punch Simulator", "SPS.lua"},
 }
 
 local function GetGame(Id)
