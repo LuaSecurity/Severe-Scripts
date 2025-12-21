@@ -101,9 +101,7 @@ RunService.Heartbeat:Connect(function()
     local WeaponsFolder = ReplicatedStorage:FindFirstChild("Weapons")
     if not WeaponsFolder then return end
 
-    for _, instance in ipairs(WeaponsFolder:GetDescendants()) do
-        if not instance:IsA("ValueBase") then continue end
-        
+    for _, instance in ipairs(WeaponsFolder:GetDescendants()) do   
         local name = instance.Name
 
         if ArsenalConfig.Rapidfire and name == "FireRate" then
